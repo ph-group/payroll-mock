@@ -1,1 +1,0 @@
-import{rt as e}from"./index-C3acjrkr.js";var t=e();function n({name:e}){return(0,t.jsxs)(`p`,{className:`p-8 text-muted-foreground`,children:[`作成中: `,e]})}export{n as Todo};

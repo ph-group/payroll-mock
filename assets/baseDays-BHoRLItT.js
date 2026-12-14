@@ -1,0 +1,1 @@
+var e=e=>e.insuredType===`短時間労働者`?11:17;export{e as t};

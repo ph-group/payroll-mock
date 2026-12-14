@@ -1,1 +1,0 @@
-import{C as e,E as t,_t as n,q as r,rt as i,v as a}from"./index-C3acjrkr.js";var o=i();function s({title:i,reason:s,to:c}){return(0,o.jsxs)(o.Fragment,{children:[(0,o.jsx)(e,{title:i}),(0,o.jsx)(t,{children:(0,o.jsx)(a,{title:s,action:(0,o.jsx)(r,{asChild:!0,variant:`outline`,children:(0,o.jsx)(n,{to:c,children:`戻る`})})})})]})}export{s as Unavailable};

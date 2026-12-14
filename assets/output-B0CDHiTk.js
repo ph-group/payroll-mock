@@ -1,0 +1,1 @@
+import{on as e,t}from"./index-BA3N0PdF.js";function n(n,r){t.logOutput(n,r),e.success(`${n}を出力しました`,{description:`見本のため、ファイルは作りません`})}export{n as t};
