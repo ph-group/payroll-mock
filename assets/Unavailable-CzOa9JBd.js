@@ -1,1 +1,0 @@
-import{I as e,j as t,sn as n,st as r,xt as i,z as a}from"./index-BA3N0PdF.js";var o=i();function s({title:i,reason:s,to:c}){return(0,o.jsxs)(o.Fragment,{children:[(0,o.jsx)(e,{title:i}),(0,o.jsx)(a,{children:(0,o.jsx)(t,{title:s,action:(0,o.jsx)(r,{asChild:!0,variant:`outline`,children:(0,o.jsx)(n,{to:c,children:`戻る`})})})})]})}export{s as Unavailable,s as default};

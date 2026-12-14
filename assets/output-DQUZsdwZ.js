@@ -1,0 +1,1 @@
+import{a as e,dn as t}from"./index-BloZUyXt.js";function n(n,r){e.logOutput(n,r),t.success(`${n}を出力しました`,{description:`見本のため、ファイルは作りません`})}export{n as t};
