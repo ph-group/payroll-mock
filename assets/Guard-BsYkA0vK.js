@@ -1,0 +1,1 @@
+import{C as e,E as t,rt as n,v as r}from"./index-C3acjrkr.js";var i=n();function a({title:n}){return(0,i.jsxs)(i.Fragment,{children:[(0,i.jsx)(e,{title:n}),(0,i.jsx)(t,{children:(0,i.jsx)(r,{title:`この画面を見る権限がありません`,description:`勤怠を入力する人は、従業員の登録を見られません。`})})]})}export{a as NoAccess};
