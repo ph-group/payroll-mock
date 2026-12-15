@@ -1,0 +1,1 @@
+import{B as e,F as t,Tt as n,U as r,dt as i,fn as a}from"./index-BJ510jFT.js";var o=n();function s({title:n,reason:s,to:c}){return(0,o.jsxs)(o.Fragment,{children:[(0,o.jsx)(e,{title:n}),(0,o.jsx)(r,{children:(0,o.jsx)(t,{title:s,action:(0,o.jsx)(i,{asChild:!0,variant:`outline`,children:(0,o.jsx)(a,{to:c,children:`戻る`})})})})]})}export{s as Unavailable};

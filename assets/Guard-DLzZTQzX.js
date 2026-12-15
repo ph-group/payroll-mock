@@ -1,1 +1,0 @@
-import{B as e,F as t,Tt as n,U as r}from"./index-BloZUyXt.js";var i=n();function a({title:n}){return(0,i.jsxs)(i.Fragment,{children:[(0,i.jsx)(e,{title:n}),(0,i.jsx)(r,{children:(0,i.jsx)(t,{title:`この画面を見る権限がありません`,description:`勤怠を入力する人は、従業員の登録を見られません。`})})]})}export{a as NoAccess};
